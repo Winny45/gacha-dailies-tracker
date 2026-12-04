@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:44:08.459529+00:00",
+ "generated_at": "2026-12-04T14:33:48.868990+00:00",
  "verdicts": {
   "nikke:persona collab queen makoto nijima": {
    "label": "Situational",
@@ -172,9 +172,18 @@
    ]
   },
   "limbus:haute couture le rouge b2f skein nest gregor": {
-   "label": "No consensus data",
-   "score": null,
-   "sources": []
+   "label": "Good Pull",
+   "score": 4.0,
+   "sources": [
+    {
+     "name": "Prydwen",
+     "url": "https://www.prydwen.gg/limbus-company/tier-list",
+     "verdict": "8/10",
+     "analysis": "",
+     "pros": [],
+     "cons": []
+    }
+   ]
   },
   "limbus:indicant s trial rodion": {
    "label": "Good Pull",
