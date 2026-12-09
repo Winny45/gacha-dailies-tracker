@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:56:46.295415+00:00",
+ "generated_at": "2026-12-09T20:20:14.472254+00:00",
  "verdicts": {
   "nikke:persona collab queen makoto nijima": {
    "label": "Situational",
@@ -173,8 +173,16 @@
   },
   "limbus:haute couture le rouge b2f skein nest gregor": {
    "label": "Good Pull",
-   "score": 4.0,
+   "score": 3.5,
    "sources": [
+    {
+     "name": "Pocket Tactics",
+     "url": "https://www.pockettactics.com/limbus-company/tier-list",
+     "verdict": "B",
+     "analysis": "",
+     "pros": [],
+     "cons": []
+    },
     {
      "name": "Prydwen",
      "url": "https://www.prydwen.gg/limbus-company/tier-list",
