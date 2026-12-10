@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:20:14.472254+00:00",
+ "generated_at": "2026-12-10T22:14:30.403513+00:00",
  "verdicts": {
   "nikke:persona collab queen makoto nijima": {
    "label": "Situational",
@@ -171,58 +171,19 @@
     }
    ]
   },
-  "limbus:haute couture le rouge b2f skein nest gregor": {
-   "label": "Good Pull",
-   "score": 3.5,
-   "sources": [
-    {
-     "name": "Pocket Tactics",
-     "url": "https://www.pockettactics.com/limbus-company/tier-list",
-     "verdict": "B",
-     "analysis": "",
-     "pros": [],
-     "cons": []
-    },
-    {
-     "name": "Prydwen",
-     "url": "https://www.prydwen.gg/limbus-company/tier-list",
-     "verdict": "8/10",
-     "analysis": "",
-     "pros": [],
-     "cons": []
-    }
-   ]
+  "limbus:heishou pack si branch adept meursault": {
+   "label": "No consensus data",
+   "score": null,
+   "sources": []
   },
-  "limbus:indicant s trial rodion": {
-   "label": "Good Pull",
-   "score": 4.0,
-   "sources": [
-    {
-     "name": "Pocket Tactics",
-     "url": "https://www.pockettactics.com/limbus-company/tier-list",
-     "verdict": "A",
-     "analysis": "",
-     "pros": [],
-     "cons": []
-    }
-   ]
-  },
-  "limbus:the house of spiders the middle nursefather outis": {
+  "limbus:everlasting faust": {
    "label": "Strong Pull",
-   "score": 5.25,
+   "score": 5.0,
    "sources": [
     {
      "name": "Pocket Tactics",
      "url": "https://www.pockettactics.com/limbus-company/tier-list",
      "verdict": "SS",
-     "analysis": "",
-     "pros": [],
-     "cons": []
-    },
-    {
-     "name": "Prydwen",
-     "url": "https://www.prydwen.gg/limbus-company/tier-list",
-     "verdict": "11/10",
      "analysis": "",
      "pros": [],
      "cons": []

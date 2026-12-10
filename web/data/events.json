@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:20:14.471786+00:00",
+ "generated_at": "2026-12-10T22:14:30.403128+00:00",
  "games": {
   "brown_dust_2": {
    "current": [],
@@ -209,32 +209,32 @@
   "limbus": {
    "current": [
     {
-     "title": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
+     "title": "Heishou Pack - Si Branch Adept Meursault",
      "category": "banner",
-     "start": "2026-11-26T12:00:00",
-     "end": "2026-12-10T10:00:00",
-     "when": "2026.11.26 12:00 - 2026.12.10 10:00",
-     "image": "images/df04d6eaa45dfa21de181605d61a85d85a775d12.png",
+     "start": "2026-12-10T12:00:00",
+     "end": "2026-12-24T10:00:00",
+     "when": "2026.12.10 12:00 - 2026.12.24 10:00",
+     "image": "images/6879bf75dcfdc7f762c3221dd919c8c888e3e46c.png",
      "source_name": "limbuscompany.wiki.gg",
      "source_url": "https://limbuscompany.wiki.gg/wiki/Extraction/Banner_History"
     },
     {
-     "title": "Indicant's Trial Rodion",
+     "title": "Everlasting Faust",
      "category": "banner",
-     "start": "2026-11-26T12:00:00",
-     "end": "2026-12-10T10:00:00",
-     "when": "2026.11.26 12:00 - 2026.12.10 10:00",
-     "image": "images/1fff9b4ec68da4742ea77cfdd81f8dde72803678.png",
+     "start": "2026-12-10T12:00:00",
+     "end": "2026-12-24T10:00:00",
+     "when": "2026.12.10 12:00 - 2026.12.24 10:00",
+     "image": "images/1af1d9e3b9fa034edd3faa2f334288e2608105dd.png",
      "source_name": "limbuscompany.wiki.gg",
      "source_url": "https://limbuscompany.wiki.gg/wiki/Extraction/Banner_History"
     },
     {
-     "title": "The House of Spiders: The Middle Nursefather Outis",
+     "title": "Heishou Pack - Si Branch Adept Meursault",
      "category": "banner",
-     "start": "2026-11-26T12:00:00",
-     "end": "2026-12-10T10:00:00",
-     "when": "2026.11.26 12:00 - 2026.12.10 10:00",
-     "image": "images/089d34889b53275306fe382232902af7d38aa2fa.png",
+     "start": "2026-12-10T12:00:00",
+     "end": "2026-12-24T10:00:00",
+     "when": "2026.12.10 12:00 - 2026.12.24 10:00",
+     "image": "images/7cf4c46a96756a2541d1613c3a1cca6f2edc53c0.png",
      "source_name": "limbuscompany.wiki.gg",
      "source_url": "https://limbuscompany.wiki.gg/wiki/Extraction/Banner_History"
     },
