@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:44:06.892006+00:00",
+ "generated_at": "2026-12-20T11:51:51.853181+00:00",
  "verdicts": {
   "nikke:persona collab queen makoto nijima": {
    "label": "Situational",
@@ -172,9 +172,18 @@
    ]
   },
   "limbus:heishou pack si branch adept meursault": {
-   "label": "No consensus data",
-   "score": null,
-   "sources": []
+   "label": "Strong Pull",
+   "score": 5.0,
+   "sources": [
+    {
+     "name": "Prydwen",
+     "url": "https://www.prydwen.gg/limbus-company/tier-list",
+     "verdict": "10/10",
+     "analysis": "",
+     "pros": [],
+     "cons": []
+    }
+   ]
   },
   "limbus:everlasting faust": {
    "label": "Strong Pull",
