@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:26:28.280615+00:00",
+ "generated_at": "2026-12-24T13:33:25.434341+00:00",
  "verdicts": {
   "nikke:persona collab queen makoto nijima": {
    "label": "Situational",
@@ -171,28 +171,41 @@
     }
    ]
   },
-  "limbus:heishou pack si branch adept meursault": {
-   "label": "Strong Pull",
-   "score": 5.0,
+  "limbus:haute couture le noir b2f dyehouse ishmael": {
+   "label": "No consensus data",
+   "score": null,
+   "sources": []
+  },
+  "limbus:dimension shredder outis": {
+   "label": "Situational",
+   "score": 3.0,
    "sources": [
     {
-     "name": "Prydwen",
-     "url": "https://www.prydwen.gg/limbus-company/tier-list",
-     "verdict": "10/10",
+     "name": "Pocket Tactics",
+     "url": "https://www.pockettactics.com/limbus-company/tier-list",
+     "verdict": "B",
      "analysis": "",
      "pros": [],
      "cons": []
     }
    ]
   },
-  "limbus:everlasting faust": {
+  "limbus:the house of spiders the index nursefather yi sang": {
    "label": "Strong Pull",
-   "score": 5.0,
+   "score": 5.25,
    "sources": [
     {
      "name": "Pocket Tactics",
      "url": "https://www.pockettactics.com/limbus-company/tier-list",
      "verdict": "SS",
+     "analysis": "",
+     "pros": [],
+     "cons": []
+    },
+    {
+     "name": "Prydwen",
+     "url": "https://www.prydwen.gg/limbus-company/tier-list",
+     "verdict": "11/10",
      "analysis": "",
      "pros": [],
      "cons": []
