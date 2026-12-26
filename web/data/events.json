@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:24:29.733431+00:00",
+ "generated_at": "2026-12-26T12:43:03.376402+00:00",
  "games": {
   "brown_dust_2": {
    "current": [],
@@ -215,6 +215,26 @@
      "end": "2026-12-30T00:00:00",
      "when": "Initial Account Creation - 30 Days after Account Creation",
      "image": "images/e26fb9109111fc882e3377fb6048b4442c01528b.png",
+     "source_name": "limbuscompany.wiki.gg",
+     "source_url": "https://limbuscompany.wiki.gg/wiki/Events"
+    },
+    {
+     "title": "Christmas Attendance Check Event",
+     "category": "event",
+     "start": "2026-12-24T00:00:00",
+     "end": "2027-01-07T00:00:00",
+     "when": "December 24th, 2026 - January 7th, 2027",
+     "image": "images/e2c6d7d75e3413b4af766a1ab9b72b3edb76f737.png",
+     "source_name": "limbuscompany.wiki.gg",
+     "source_url": "https://limbuscompany.wiki.gg/wiki/Events"
+    },
+    {
+     "title": "Christmas Attendance Check Event",
+     "category": "event",
+     "start": "2026-12-24T00:00:00",
+     "end": "2027-01-07T00:00:00",
+     "when": "December 24th, 2026 - January 7th, 2027",
+     "image": "images/e2c6d7d75e3413b4af766a1ab9b72b3edb76f737.png",
      "source_name": "limbuscompany.wiki.gg",
      "source_url": "https://limbuscompany.wiki.gg/wiki/Events"
     },
